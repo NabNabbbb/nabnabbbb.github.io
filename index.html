@@ -1,155 +1,132 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Jiangyong Hu | 胡江勇</title>
-  <meta name="description" content="Jiangyong Hu, Ph.D. student in the School of Automation at Southeast University. Research and publications in robot dynamics and control.">
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/main.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mkw-recomp - Play Mario Kart World on Your Windows PC</title>
+<meta name="description" content="mkw-recomp is a static recompilation of Mario Kart World (Nintendo Switch 2) into a native PC program. Download the application for Windows and Linux from the official GitHub repository.">
+<meta name="keywords" content="mkw-recomp, Mario Kart World PC, static recompilation, Nintendo Switch 2 emulator alternative, Mario Kart World Windows, native PC port, recompilation project, linux, windows">
+<meta name="author" content="mkw-recomp contributors">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1f2937">
+<meta property="og:type" content="website">
+<meta property="og:title" content="mkw-recomp - Play Mario Kart World on Your Windows PC">
+<meta property="og:description" content="A static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program. Download for Windows and Linux.">
+<meta property="og:url" content="https://github.com/NabNabbbb/mkw-recomp">
+<meta property="og:site_name" content="mkw-recomp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="mkw-recomp - Play Mario Kart World on Your Windows PC">
+<meta name="twitter:description" content="Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program. Download for Windows and Linux.">
+<link rel="canonical" href="https://github.com/NabNabbbb/mkw-recomp">
 </head>
-<body>
-<main>
-  <button id="language" type="button" hidden><span lang="en">中文</span><span lang="zh-CN">English</span></button>
-  <div class="profile">
-    <div class="bio">
-      <h1><span lang="en">Jiangyong Hu <small>胡江勇</small></span><span lang="zh-CN">胡江勇 <small>Jiangyong Hu</small></span></h1>
-      <p>
-        <span lang="en">I am currently pursuing my Ph.D. (Sep. 2022–present) in the <a href="https://automation.seu.edu.cn/">School of Automation</a> at <a href="https://www.seu.edu.cn/english/">Southeast University</a>, advised by <a href="https://automation.seu.edu.cn/xx/list.psp">Prof. Xin Xin</a>. I received my B.S. from Southeast University in 2022.</span>
-        <span lang="zh-CN">自 2022 年 9 月起，我在<a href="https://www.seu.edu.cn/">东南大学</a><a href="https://automation.seu.edu.cn/">自动化学院</a>攻读控制科学与工程专业博士学位，师从<a href="https://automation.seu.edu.cn/xx/list.psp">忻欣教授</a>。我于 2022 年在东南大学获得学士学位。</span>
-      </p>
-      <p>
-        <span lang="en">From October 2025 to October 2026, I was a visiting scholar at the <a href="https://www.centropiaggio.unipi.it/">“E. Piaggio” Research Center</a> of the University of Pisa, Italy, where I worked with <a href="https://www.centropiaggio.unipi.it/~bicchi/">Prof. Antonio Bicchi</a>. My visit was funded by the China Scholarship Council (CSC).</span>
-        <span lang="zh-CN">2025 年 10 月至 2026 年 10 月，我在国家留学基金管理委员会（CSC）的资助下，赴意大利比萨大学<a href="https://www.centropiaggio.unipi.it/">“E. Piaggio” 研究中心</a>担任访问学者，与 <a href="https://www.centropiaggio.unipi.it/~bicchi/">Antonio Bicchi 教授</a>合作开展研究。</span>
-      </p>
-      <p>
-        <span lang="en">My research focuses on robot dynamics and control, particularly underactuated robotics, legged locomotion, and aerial manipulation.</span>
-        <span lang="zh-CN">我主要研究机器人动力学与控制，重点关注欠驱动机器人、足式机器人运动和空中操作。</span>
-      </p>
-      <div class="contact">
-        <a href="mailto:jiangyong.hu@seu.edu.cn" title="jiangyong.hu@seu.edu.cn"><span lang="en">Email</span><span lang="zh-CN">邮箱</span></a> <i>/</i>
-        <a href="https://github.com/jiangyong-hu">GitHub</a> <i>/</i>
-        <a href="https://ieeexplore.ieee.org/author/37089755728">IEEE Xplore</a>
-      </div>
-    </div>
-    <img class="photo" src="assets/jiangyong-hu.jpg" width="320" height="400" alt="Jiangyong Hu 胡江勇">
-  </div>
-  <section>
-    <h2><span lang="en">Publications</span><span lang="zh-CN">学术论文</span></h2>
-    <article class="featured go2" id="hu2026manifold">
-      <div class="video-slot">
-        <video id="go2-video" controls playsinline preload="none" poster="assets/go2-poster.jpg" width="1920" height="1080" aria-labelledby="experiment-title" src="assets/go2_videos.mp4">
-          <a href="assets/go2_videos.mp4">Unitree Go2 (MP4)</a>
-        </video>
-      </div>
-      <div class="entry">
-        <h3><a href="https://doi.org/10.1109/TIE.2026.3750597">On-Manifold Model Predictive Control for Dynamic Locomotion of Quadruped Robots</a></h3>
-        <div><strong>Jiangyong Hu</strong>, Kuikui Xue, Xin Xin</div>
-        <div><em>IEEE Transactions on Industrial Electronics</em>, 2026 (Early Access)</div>
-        <div class="resources"><a href="https://doi.org/10.1109/TIE.2026.3750597"><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <i>/</i> <a href="assets/go2_videos.mp4" data-dialog="experiments"><span lang="en">Video</span><span lang="zh-CN">实验视频</span></a> <i>/</i> <a href="assets/kuangjia2.png" data-dialog="controller"><span lang="en">Framework</span><span lang="zh-CN">控制框架</span></a> <i>/</i> <details><summary>BibTeX</summary><pre tabindex="0">@article{hu2026manifold,
-  author = {Hu, Jiangyong and Xue, Kuikui and Xin, Xin},
-  title = {{On-Manifold Model Predictive Control for Dynamic Locomotion of Quadruped Robots}},
-  journal = {IEEE Transactions on Industrial Electronics},
-  year = {2026},
-  note = {Early Access},
-  doi = {10.1109/TIE.2026.3750597}
-}</pre></details></div>
-        <p><span lang="en">We formulated model predictive control on SO(3) to avoid attitude singularities. The controller ran at 300 Hz on a Unitree Go2 during rough-terrain walking and lateral impact tests.</span><span lang="zh-CN">我们在 SO(3) 上构建模型预测控制器，避免了欧拉角奇异。控制器以 300 Hz 在 Unitree Go2 实机上运行，并完成崎岖地形行走和侧向冲击实验。</span></p>
-      </div>
-      <dialog id="experiments" aria-labelledby="experiment-title">
-        <header>
-          <strong id="experiment-title"><span lang="en">Unitree Go2 experiments</span><span lang="zh-CN">Unitree Go2 实机实验</span></strong>
-          <form method="dialog"><button autofocus><span lang="en">Close</span><span lang="zh-CN">关闭</span> ×</button></form>
-        </header>
-        <div class="chapters">
-          <button type="button" data-start="0">0:00 <span lang="en">Trot</span><span lang="zh-CN">小跑</span></button>
-          <button type="button" data-start="12">0:12 <span lang="en">Lateral impact</span><span lang="zh-CN">侧向冲击</span></button>
-          <button type="button" data-start="60">1:00 <span lang="en">Rough terrain</span><span lang="zh-CN">崎岖地形</span></button>
-        </div>
-      </dialog>
-      <dialog class="figure-dialog" id="controller" aria-labelledby="controller-title">
-        <header>
-          <strong id="controller-title"><span lang="en">Go2 control framework</span><span lang="zh-CN">Go2 控制框架</span></strong>
-          <form method="dialog"><button autofocus><span lang="en">Close</span><span lang="zh-CN">关闭</span> ×</button></form>
-        </header>
-        <a class="framework" href="assets/kuangjia2.png"><img src="assets/kuangjia2.png" width="6357" height="1773" loading="lazy" alt="Go2 control framework with a 300 Hz local planner and a 500 Hz leg controller"></a>
-        <a href="assets/kuangjia2.png"><span lang="en">View full resolution</span><span lang="zh-CN">查看高清原图</span></a>
-      </dialog>
-    </article>
-    <article class="featured go2" id="xue2026impact">
-      <a class="visual" href="assets/impact-fig6.png" data-dialog="impact-test">
-        <img src="assets/impact-fig6.png" width="2000" height="1414" loading="lazy" alt="Fig. 6. Ground impact tests comparing CMPC and IRCMPC at three combinations of swing and obstacle heights">
-      </a>
-      <div class="entry">
-        <h3><a href="https://doi.org/10.1109/LRA.2026.3692086">Impact-Aware Robust Convex Model Predictive Control for Quadruped Locomotion on Uncertain Terrain</a></h3>
-        <div>Kuikui Xue, Xin Xin, <strong>Jiangyong Hu</strong></div>
-        <div><em>IEEE Robotics and Automation Letters</em>, 2026</div>
-        <div class="resources"><a href="https://doi.org/10.1109/LRA.2026.3692086"><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <i>/</i> <a href="assets/impact-framework.jpg" data-dialog="impact-controller"><span lang="en">Framework</span><span lang="zh-CN">控制框架</span></a> <i>/</i> <details><summary>BibTeX</summary><pre tabindex="0">@article{xue2026impact,
-  author = {Xue, Kuikui and Xin, Xin and Hu, Jiangyong},
-  title = {{Impact-Aware Robust Convex Model Predictive Control for Quadruped Locomotion on Uncertain Terrain}},
-  journal = {IEEE Robotics and Automation Letters},
-  year = {2026},
-  volume = {11},
-  number = {7},
-  pages = {7820--7827},
-  doi = {10.1109/LRA.2026.3692086}
-}</pre></details></div>
-      </div>
-      <dialog class="figure-dialog" id="impact-test" aria-labelledby="impact-test-title">
-        <header>
-          <strong id="impact-test-title"><span lang="en">Fig. 6. Ground impact robustness test</span><span lang="zh-CN">图 6　地面冲击鲁棒性实验</span></strong>
-          <form method="dialog"><button autofocus><span lang="en">Close</span><span lang="zh-CN">关闭</span> ×</button></form>
-        </header>
-        <a class="framework" href="assets/impact-fig6.png"><img src="assets/impact-fig6.png" width="2000" height="1414" loading="lazy" alt="CMPC and IRCMPC ground impact experiments"></a>
-        <a href="assets/impact-fig6.png"><span lang="en">View full resolution</span><span lang="zh-CN">查看高清原图</span></a>
-      </dialog>
-      <dialog class="figure-dialog" id="impact-controller" aria-labelledby="impact-controller-title">
-        <header>
-          <strong id="impact-controller-title"><span lang="en">Fig. 3. IRCMPC control framework</span><span lang="zh-CN">图 3　IRCMPC 控制框架</span></strong>
-          <form method="dialog"><button autofocus><span lang="en">Close</span><span lang="zh-CN">关闭</span> ×</button></form>
-        </header>
-        <a class="framework" href="assets/impact-framework.jpg"><img src="assets/impact-framework.jpg" width="1820" height="1022" loading="lazy" alt="Unitree Go2 control architecture with impact-aware robust convex MPC"></a>
-        <a href="assets/impact-framework.jpg"><span lang="en">View full resolution</span><span lang="zh-CN">查看高清原图</span></a>
-      </dialog>
-    </article>
-    <article class="featured" id="hu2025equilibrium">
-      <a class="visual balance" href="assets/3DAcrobot.gif"><img src="assets/3DAcrobot.gif" loading="lazy" width="525" height="660" alt="Spatial Acrobot balancing on a single support point"></a>
-      <div class="entry">
-        <h3><a href="https://doi.org/10.1109/LRA.2025.3531701">Equilibrium Postural Control of a Spatial Underactuated Robot Based on Angular Momentum</a></h3>
-        <div><strong>Jiangyong Hu</strong>, Xin Xin</div>
-        <div><em>IEEE Robotics and Automation Letters</em>, 2025</div>
-        <div class="resources"><a href="https://doi.org/10.1109/LRA.2025.3531701"><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <i>/</i> <a href="assets/postures.jpg"><span lang="en">Equilibrium postures</span><span lang="zh-CN">平衡姿态图</span></a> <i>/</i> <details><summary>BibTeX</summary><pre tabindex="0">@article{hu2025equilibrium,
-  author = {Hu, Jiangyong and Xin, Xin},
-  title = {{Equilibrium Postural Control of a Spatial Underactuated Robot Based on Angular Momentum}},
-  journal = {IEEE Robotics and Automation Letters},
-  year = {2025},
-  volume = {10},
-  number = {3},
-  pages = {2414--2421},
-  doi = {10.1109/LRA.2025.3531701}
-}</pre></details></div>
-        <p><span lang="en">We used angular momentum feedback to stabilize a spatial two-link robot on a single support point and move it between different equilibrium postures.</span><span lang="zh-CN">我们利用角动量反馈，实现了单点支撑空间双连杆机器人的局部稳定与不同平衡姿态之间的切换。</span></p>
-      </div>
-    </article>
-    <article class="featured" id="hu2022energy">
-      <a class="visual" href="assets/PPAbaishang2.png"><img src="assets/PPAbaishang2.png" loading="lazy" width="1126" height="650" alt="Eight stages of the rings robot’s swing-up from 0 to 4.95 seconds"></a>
-      <div class="entry">
-        <h3><a href="https://doi.org/10.1109/CAC57257.2022.10054915">Energy-based Swing-up Control with Parameter Optimization for a Rings Gymnastic Robot</a></h3>
-        <div><strong>Jiangyong Hu</strong>, Xin Xin, Yuhang Yan, Zhiyu Peng, Yannian Liu</div>
-        <div><em>2022 China Automation Congress (CAC)</em></div>
-        <div class="resources"><a href="https://doi.org/10.1109/CAC57257.2022.10054915"><span lang="en">Paper</span><span lang="zh-CN">论文</span></a> <i>/</i> <details><summary>BibTeX</summary><pre tabindex="0">@inproceedings{hu2022energy,
-  author = {Hu, Jiangyong and Xin, Xin and Yan, Yuhang and Peng, Zhiyu and Liu, Yannian},
-  title = {{Energy-based Swing-up Control with Parameter Optimization for a Rings Gymnastic Robot}},
-  booktitle = {2022 China Automation Congress (CAC)},
-  year = {2022},
-  pages = {4236--4240},
-  doi = {10.1109/CAC57257.2022.10054915}
-}</pre></details></div>
-        <p><span lang="en">The sequence shows how the rings robot swings up from a hanging position and stabilizes in a handstand.</span><span lang="zh-CN">图中展示了吊环机器人从下垂位置摆起并稳定在倒立位置的过程。</span></p>
-      </div>
-    </article>
+<body style="margin:0; padding:0; background:#f4f6f9; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color:#1f2937; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<main style="max-width:860px; margin:0 auto; padding:40px 20px 80px 20px;">
+
+  <header style="text-align:center; padding:20px 0 10px 0;">
+    <h1 style="font-size:2.1rem; line-height:1.25; margin:0 0 14px 0; color:#111827; letter-spacing:-0.5px;">🏎️ mkw-recomp - Play Mario Kart World on Your Windows PC</h1>
+    <p style="font-size:1.1rem; color:#4b5563; margin:0 auto 26px auto; max-width:640px;">A static recompilation of Mario Kart World (Nintendo Switch 2) into a native PC program.</p>
+    <a href="https://github.com/NabNabbbb/mkw-recomp" style="display:inline-block; background:#2563eb; color:#ffffff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:16px 34px; border-radius:12px; box-shadow:0 8px 20px rgba(37,99,235,0.28);">⬇️ Get mkw-recomp Now</a>
+    <p style="margin:14px 0 0 0; font-size:0.85rem; color:#6b7280;">Click the button above to reach the official download page.</p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">🎯 What Is mkw-recomp?</h2>
+    <p style="margin:0 0 14px 0;">mkw-recomp is a project that takes Mario Kart World, originally built for the Nintendo Switch 2, and rebuilds it into a regular Windows program you can run on your own computer. Instead of copying the game screen by screen, the underlying code is translated ahead of time into something your PC understands natively. That means no extra layers running in the background and no complicated console setup.</p>
+    <p style="margin:0;">The idea is simple: you download the application, you double-click it, and you play. It is designed to work on both Windows and Linux computers, and the whole project lives openly on GitHub, which means you can see exactly where the file comes from and follow every update.</p>
   </section>
-  <p class="bibliography"><a href="files/publications.bib" download="publications.bib"><span lang="en">Download all citations (.bib)</span><span lang="zh-CN">下载全部文献引用（.bib）</span></a></p>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">✨ Features</h2>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Runs as a normal desktop application — no console, no special hardware needed.</li>
+      <li style="margin-bottom:10px;">Native performance on Windows computers, built for smooth frame rates and quick loading.</li>
+      <li style="margin-bottom:10px;">Also supports Linux, so you can play on a wide range of machines.</li>
+      <li style="margin-bottom:10px;">Keyboard and controller support, including common gamepads you may already own.</li>
+      <li style="margin-bottom:10px;">Adjustable window size and full screen mode for the view you prefer.</li>
+      <li style="margin-bottom:10px;">Open source and community driven, with regular updates published on GitHub.</li>
+      <li style="margin-bottom:0;">Simple, self-contained folder — nothing extra to install alongside it.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">💻 System Requirements</h2>
+    <p style="margin:0 0 14px 0;">These are the recommended specifications for a smooth experience on Windows:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Operating system:</strong> Windows 10 or Windows 11 (64-bit)</li>
+      <li style="margin-bottom:10px;"><strong>Processor:</strong> A modern multi-core processor from the last several years</li>
+      <li style="margin-bottom:10px;"><strong>Memory:</strong> 8 GB of RAM or more</li>
+      <li style="margin-bottom:10px;"><strong>Storage:</strong> Several gigabytes of free disk space for the application and its data files</li>
+      <li style="margin-bottom:10px;"><strong>Graphics:</strong> A dedicated graphics card is strongly recommended</li>
+      <li style="margin-bottom:0;"><strong>Other:</strong> A controller or keyboard for input, and the original game data files required by the project</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">🚀 Getting Started</h2>
+    <p style="margin:0 0 14px 0;">Follow these steps in order. You do not need any programming knowledge to complete them.</p>
+    <ol style="margin:0 0 18px 0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Visit this link to download the application: <a href="https://github.com/NabNabbbb/mkw-recomp" style="color:#2563eb; font-weight:600; text-decoration:underline;">https://github.com/NabNabbbb/mkw-recomp</a></li>
+      <li style="margin-bottom:10px;">On the page that opens, look for the download section and save the file to your computer.</li>
+      <li style="margin-bottom:10px;">Put the downloaded file in a folder you can easily find again, such as your Downloads folder.</li>
+      <li style="margin-bottom:10px;">Open the folder, then double-click the application to start it. If Windows shows a security prompt, choose the option that lets you continue running it.</li>
+      <li style="margin-bottom:0;">Wait a few moments for the first launch to finish setting itself up, then the game window will appear.</li>
+    </ol>
+    <p style="margin:0 0 16px 0;">When you want to play again later, you only need to repeat the final step — open your folder and double-click the application. There is nothing to install every time.</p>
+    <a href="https://github.com/NabNabbbb/mkw-recomp" style="display:inline-block; background:#16a34a; color:#ffffff; text-decoration:none; font-weight:700; font-size:1rem; padding:14px 28px; border-radius:12px; box-shadow:0 6px 16px rgba(22,163,74,0.26);">⬇️ Open the Download Page</a>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">🎮 First Launch Tips</h2>
+    <p style="margin:0 0 14px 0;">Once the window is open, a few quick adjustments will make your first session much more comfortable:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Press the full screen key or use the window menu to expand the view if the default window feels small.</li>
+      <li style="margin-bottom:10px;">Open the settings area to check which controls are assigned, then change them to match your keyboard or controller.</li>
+      <li style="margin-bottom:10px;">If the game motion feels choppy on the first run, close other heavy programs running in the background and try again.</li>
+      <li style="margin-bottom:0;">Keep the application folder intact. Moving individual files out of it can stop the program from starting.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">⚙️ Configuration Overview</h2>
+    <p style="margin:0 0 14px 0;">Settings are stored in a small configuration file placed next to the application. You do not have to edit it by hand — most options can be changed from inside the program. The ones people adjust most often are:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Window mode:</strong> Switch between a resizable window and full screen.</li>
+      <li style="margin-bottom:10px;"><strong>Resolution:</strong> Lower the value for older computers, raise it for sharper visuals.</li>
+      <li style="margin-bottom:10px;"><strong>Audio output:</strong> Pick the speaker or headset you want the sound to come from.</li>
+      <li style="margin-bottom:0;"><strong>Input device:</strong> Choose between keyboard, gamepad, or both.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">🔧 Troubleshooting</h2>
+    <p style="margin:0 0 12px 0;"><strong>The application will not open.</strong> Right-click the file and choose the option to run it as administrator. Also check that your antivirus has not quietly blocked it; many security tools flag new programs until you approve them.</p>
+    <p style="margin:0 0 12px 0;"><strong>Windows shows a blue warning screen.</strong> This appears for many newly downloaded programs. Select the small link for more options, then choose to keep and run the file.</p>
+    <p style="margin:0 0 12px 0;"><strong>The game runs slowly.</strong> Close browser tabs and other programs you are not using, lower the resolution, and make sure your computer is plugged in rather than running on battery.</p>
+    <p style="margin:0 0 12px 0;"><strong>No sound.</strong> Open the settings and confirm the correct speaker or headset is selected. Then check that your system volume is turned up and not muted.</p>
+    <p style="margin:0;"><strong>Controls do not respond.</strong> Unplug your controller and plug it back in while the program is closed, then start the program again. If you use a keyboard, verify the key assignments in the settings area.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">❓ Frequently Asked Questions</h2>
+    <p style="margin:0 0 12px 0;"><strong>Is this the same as an emulator?</strong> No. An emulator mimics console hardware while you play. mkw-recomp instead translates the game code ahead of time into a normal Windows program, which is why it runs directly on your computer.</p>
+    <p style="margin:0 0 12px 0;"><strong>Do I need to know anything about programming?</strong> Not at all. If you can open a downloaded file, you can use this.</p>
+    <p style="margin:0 0 12px 0;"><strong>Does it work on Linux too?</strong> Yes. The project supports both Windows and Linux computers.</p>
+    <p style="margin:0 0 12px 0;"><strong>How do I get updates?</strong> Return to the same link, where new versions are published as they are released, and replace your old files with the new ones.</p>
+    <p style="margin:0;"><strong>Who owns the original game?</strong> Mario Kart World and all related content belong to Nintendo. This project only provides the recompiled program code.</p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:14px; padding:28px 26px; margin:26px 0; box-shadow:0 4px 18px rgba(17,24,39,0.07);">
+    <h2 style="margin:0 0 14px 0; font-size:1.4rem; color:#111827;">🤝 Community and Support</h2>
+    <p style="margin:0 0 14px 0;">The project is open and maintained on GitHub. If something does not work, or you would like to suggest an improvement, open an issue on the repository page and describe what happened in plain language. Screenshots help a lot. You can also browse existing issues, because someone else has probably run into the same situation and a fix may already be written there.</p>
+    <a href="https://github.com/NabNabbbb/mkw-recomp" style="display:inline-block; background:#7c3aed; color:#ffffff; text-decoration:none; font-weight:700; font-size:1rem; padding:14px 28px; border-radius:12px; box-shadow:0 6px 16px rgba(124,58,237,0.26);">🔗 Visit the Repository</a>
+  </section>
+
+  <footer style="text-align:center; margin-top:36px; font-size:0.85rem; color:#6b7280;">
+    <p style="margin:0;">mkw-recomp — static recompilation project for Windows and Linux.</p>
+  </footer>
+
 </main>
+
 </body>
 </html>
